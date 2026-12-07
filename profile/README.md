@@ -1,4 +1,4 @@
-<img src="../assets/branding/linguini.svg" width="160" alt="Linguini mascot">
+<img src="../assets/branding/lunguini_github.png" width="160" alt="Linguini mascot">
 
 # Lunguini
 
