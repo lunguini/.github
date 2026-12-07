@@ -1,4 +1,6 @@
-# ![Lunguini](../assets/branding/wordmark.svg)
+<img src="../assets/branding/linguini.svg" width="160" alt="Linguini mascot">
+
+# Lunguini
 
 Lunguini is an independent software studio building tools for writing and reviewing code, making interfaces, and running software on your own machines.
 
