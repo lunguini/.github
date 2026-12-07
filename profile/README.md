@@ -12,34 +12,34 @@ We favor small tools that compose, interfaces that are easy to extend, and caref
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/lunguini/flatte"><img src="../assets/projects/flatte.svg" width="48" alt=""><br><strong>Flatte</strong></a><br>
-      Go framework for terminal UIs.<br>
+      Go framework for terminal UIs, native macOS GUIs, and browser apps via WebAssembly.<br>
       <a href="https://flatte.lunguini.com/">Browser demo</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/lunguini/penne"><img src="../assets/projects/penne.svg" width="48" alt=""><br><strong>Penne</strong></a><br>
-      Code review and editing for agent workflows.<br>
+      Local-first IDE for reviewing agent changes and managing coding sessions.<br>
       <a href="https://github.com/lunguini/penne-releases/releases">Downloads</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/lunguini/rum"><img src="../assets/projects/rum.png" width="48" alt=""><br><strong>Rum</strong></a><br>
-      Wine wrapper for macOS.<br>
+      Run Windows apps and games on macOS and manage their Wine environments.<br>
       <a href="https://github.com/lunguini/rum#readme">Setup</a>
     </td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/lunguini/gocker"><img src="../assets/projects/gocker.jpg" width="48" alt=""><br><strong>gocker</strong></a><br>
-      Docker-compatible CLI for Apple Container.<br>
+      Docker-compatible CLI and API for Apple Container on macOS and containerd on Linux.<br>
       <a href="https://github.com/lunguini/gocker#readme">Setup</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/lunguini/retro.tools"><img src="../assets/projects/retro-tools.svg" width="48" alt=""><br><strong>Retro Tools</strong></a><br>
-      Peer-to-peer team retrospectives.<br>
+      Peer-to-peer retrospective boards stored in participants’ browsers.<br>
       <a href="https://retro.lunguini.com/">Open app</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/lunguini/smolify"><img src="../assets/projects/smolify.png" width="48" alt=""><br><strong>Smolify</strong></a><br>
-      Spotify client for terminal and desktop.<br>
+      Spotify client for the terminal and macOS desktop.<br>
       <a href="https://github.com/lunguini/smolify#readme">Setup</a>
     </td>
   </tr>
