@@ -47,7 +47,7 @@ We favor small tools that compose, interfaces that are easy to extend, and caref
 
 ## Get involved
 
-We work asynchronously on GitHub. Open an issue in the relevant repository for a reproducible bug or a concrete improvement. Use Discussions where enabled to talk through a proposal, share a project you built, or compare approaches.
+We work asynchronously on GitHub. Use [Lunguini Discussions](https://github.com/orgs/lunguini/discussions) for ideas that span projects, studio-wide questions, and showcases. For a reproducible bug or a concrete improvement, open an issue in the relevant repository. Use that project’s Discussions tab for project-specific proposals where available.
 
 Code and docs are welcome, as are performance measurements, design feedback, and architecture questions. Check the project’s README for setup details and any contribution guidance.
 

@@ -9,3 +9,5 @@ The organization overview reads [profile/README.md](profile/README.md) from the 
 - **Review a change.** Check links signed out and preview the profile on a review branch in GitHub’s light and dark themes. Check a narrow viewport and confirm the heading, project names, and links remain readable. After an approved merge, check the public organization Overview.
 
 Keep descriptions and flagship selection editorial. The profile uses relative asset paths and a three-column HTML table supported by GitHub’s Markdown renderer.
+
+Before publishing the profile, enable organization Discussions in Lunguini’s organization settings, select `lunguini/.github` as the source repository, and verify that the board is accessible while signed out.
