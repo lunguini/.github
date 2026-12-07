@@ -10,4 +10,4 @@ The organization overview reads [profile/README.md](profile/README.md) from the 
 
 Keep descriptions and flagship selection editorial. The profile uses relative asset paths and a three-column HTML table supported by GitHub’s Markdown renderer.
 
-Before publishing the profile, enable organization Discussions in Lunguini’s organization settings, select `lunguini/.github` as the source repository, and verify that the board is accessible while signed out.
+The public organization Discussions board uses `lunguini/.github` as its source. Edit `.github/DISCUSSION_TEMPLATE/general.yml` to update the General form. GitHub loads the form from the default branch. After publishing, open a new General discussion to check the form without submitting a post.

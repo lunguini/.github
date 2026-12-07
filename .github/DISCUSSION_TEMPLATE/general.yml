@@ -1,0 +1,12 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use General for conversations that span Lunguini projects or concern the studio as a whole. For a reproducible bug in one project, open an issue in that project's repository.
+  - type: textarea
+    id: discussion
+    attributes:
+      label: What would you like to discuss?
+      description: Share the context and what you'd like others to weigh in on. Link to relevant projects, discussions, or examples if you have them.
+    validations:
+      required: true
